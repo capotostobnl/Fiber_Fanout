@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Fiber Fanout")(type "KiCad")(uri "${KIPRJMOD}/Fiber Fanout.pretty")(options "")(descr ""))
+)

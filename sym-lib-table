@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Fiber_Fanout")(type "KiCad")(uri "${KIPRJMOD}/Fiber_Fanout.kicad_sym")(options "")(descr ""))
+)

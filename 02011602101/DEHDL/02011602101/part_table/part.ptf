@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART '02011602101'
+CLASS = IO
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "HARTING", "02011602101" (!) = "", "02011602101", "Other", "617-02-01-160-2101", "https://www.mouser.co.uk/ProductDetail/HARTING/02011602101?qs=gIpPgrDBK%2FiN8XfUeD%252BbbA%3D%3D", "02011602101", "https://www.arrow.com/en/products/02011602101/harting?utm_currency=USD&region=europe", "har-bus 64 male angled 160pin, THR/SMC, PL2", "https://b2b.harting.com/files/download/PRD/PDF_DS/PDF_DS_02011200201.pdf", "11.1 mm"
+END_PART
+
+END.

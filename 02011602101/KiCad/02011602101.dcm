@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP 02011602101
+D har-bus 64 male angled 160pin, THR/SMC, PL2
+K
+F https://b2b.harting.com/files/download/PRD/PDF_DS/PDF_DS_02011200201.pdf
+$ENDCMP
+#
+#End Doc Library
