@@ -1,0 +1,128 @@
+(footprint "APB3227SURKZGKC"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -2.2 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "9a9888c2-2fd9-4ab4-a072-d2c19a1a7cd1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "APB3227SURKZGKC"
+		(at 0 -3.7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "66cda260-c8d7-467a-b4d8-37eeb73b324b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at -1.75 0.7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "39c97b5c-1f2f-4773-9414-e6c05ba98f8b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at -1.75 0.7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "eb7c211a-4a7c-4680-98a3-76dcb98f5023")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -0.734 -0.062) (xy -0.48 -0.57) (xy -0.48 0.446)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "691ec41b-a59c-47b5-80c2-3d9a1affb9e0")
+	)
+	(fp_rect
+		(start -2.55 -1.2)
+		(end 2.55 1.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "c7d1fda4-bc90-48a0-8b48-4d33fba14a1e")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -2.2 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "21df31fb-e192-41a3-ad3b-8cc9dbebb90f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.75 0.7)
+		(size 1.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "eade7863-1ad4-4afd-af27-3a352d30a497")
+	)
+	(pad "2" smd rect
+		(at -1.75 -0.7)
+		(size 1.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "50395672-c6f3-4271-81b7-c05edf70f829")
+	)
+	(pad "3" smd rect
+		(at 1.75 -0.7)
+		(size 1.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4bc73d43-98de-47d8-892a-c13a0366713a")
+	)
+	(pad "4" smd rect
+		(at 1.75 0.7)
+		(size 1.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e78c3002-116c-41c4-a121-7c5cce64750a")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/APB3227.STEP"
+		(offset
+			(xyz 0 0 0.2)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)

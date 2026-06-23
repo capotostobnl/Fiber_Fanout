@@ -1,0 +1,140 @@
+(footprint "SLP3-350-200-F"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -10.874 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "882d22f6-b73c-4dcf-8d7e-9775f8a1d6c0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "SLP3-350-200-F"
+		(at 0 -9.374 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "31be019d-e76d-4756-a439-12c0eed53ae2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b372ddee-0964-441b-b334-178d97756d84")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c2e65655-79c5-44bf-9a95-82451bf9d6fb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(fp_line
+		(start -2.25 2.507)
+		(end 2.25 2.507)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "27b5b933-b09f-4ee0-89c3-1f483af36632")
+	)
+	(fp_rect
+		(start -2.25 -1.8)
+		(end 2.25 1.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "1106ac61-7107-4e4a-8266-ba507392465b")
+	)
+	(fp_rect
+		(start -2.3 -3.9)
+		(end 2.3 7.607)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "a2256d6c-feb8-4268-b2c2-5d5d607622ee")
+	)
+	(fp_text user "BOARD EDGE"
+		(at 0 3.302 0)
+		(unlocked yes)
+		(layer "Dwgs.User")
+		(uuid "78293951-bcae-4262-a530-c2378923dd3f")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.0625)
+			)
+			(justify bottom)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -7.874 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "0108ab1b-98e6-431d-ab51-8d77801e3542")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at -1.25 -2.7)
+		(size 1.3 1.3)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "f8e5592c-cae0-4d14-a4d7-491639712374")
+	)
+	(pad "" np_thru_hole circle
+		(at 1.25 -2.7)
+		(size 1.3 1.3)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "357abdf0-bc2c-473d-a41a-604445d1147f")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/SLP3-350-200-F--3DModel-STEP-510211.STEP"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)

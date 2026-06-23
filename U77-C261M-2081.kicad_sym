@@ -1,0 +1,577 @@
+
+(kicad_symbol_lib (version 20211014) (generator kicad_symbol_editor)
+  (symbol "U77-C261M-2081" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+    (property "Reference" "J" (id 0) (at -10.16 15.875 0)
+      (effects (font (size 1.27 1.27)) (justify bottom left))
+    )
+    (property "Value" "U77-C261M-2081" (id 1) (at -10.16 -20.32 0)
+      (effects (font (size 1.27 1.27)) (justify bottom left))
+    )
+    (property "Footprint" "U77-C261M-2081:AMPHENOL_U77-C261M-2081" (id 2) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "DigiKey_Part_Number" "664-U77C261M2081-ND" (id 4) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "SnapEDA_Link" "https://www.snapeda.com/parts/U77-C261M-2081/Amphenol/view-part/?ref=snap" (id 5) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "MAXIMUM_PACKAGE_HEIGHT" "14.25 mm" (id 6) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Package" "None" (id 7) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Check_prices" "https://www.snapeda.com/parts/U77-C261M-2081/Amphenol/view-part/?ref=eda" (id 8) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "STANDARD" "Manufacturer Recommendations" (id 9) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "PARTREV" "C" (id 10) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "MF" "Amphenol" (id 11) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "MP" "U77-C261M-2081" (id 12) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Description" "\n                        \n                             Position SFP+ Cage, Ganged (1 x 2) Connector Press-Fit Through Hole, Right Angle\n                        \n" (id 13) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "MANUFACTURER" "Amphenol" (id 14) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (symbol "U77-C261M-2081_1_0"
+      (rectangle (start -10.16 -17.78) (end 10.16 15.24)
+        (stroke (width 0.254)) (fill (type background))
+      )
+      (pin passive line (at -15.24 12.7 0) (length 5.08)
+        (name "P1_1"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P1_1"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line (at 15.24 -15.24 180.0) (length 5.08)
+        (name "CHASSIS_GND1"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "SH1"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line (at 15.24 -15.24 180.0) (length 5.08) hide
+        (name "CHASSIS_GND1"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "SH2"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line (at 15.24 -15.24 180.0) (length 5.08) hide
+        (name "CHASSIS_GND1"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "SH3"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line (at 15.24 -15.24 180.0) (length 5.08) hide
+        (name "CHASSIS_GND1"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "SH4"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line (at 15.24 -15.24 180.0) (length 5.08) hide
+        (name "CHASSIS_GND1"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "SH5"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line (at 15.24 -15.24 180.0) (length 5.08) hide
+        (name "CHASSIS_GND1"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "SH6"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line (at 15.24 -15.24 180.0) (length 5.08) hide
+        (name "CHASSIS_GND1"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "SH7"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line (at 15.24 -15.24 180.0) (length 5.08) hide
+        (name "CHASSIS_GND1"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "SH8"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line (at 15.24 -15.24 180.0) (length 5.08) hide
+        (name "CHASSIS_GND1"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "SH9"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line (at 15.24 -15.24 180.0) (length 5.08) hide
+        (name "CHASSIS_GND1"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "SH10"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line (at 15.24 -15.24 180.0) (length 5.08) hide
+        (name "CHASSIS_GND1"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "SH11"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line (at 15.24 -15.24 180.0) (length 5.08) hide
+        (name "CHASSIS_GND1"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "SH12"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line (at 15.24 -15.24 180.0) (length 5.08) hide
+        (name "CHASSIS_GND1"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "SH13"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line (at 15.24 -15.24 180.0) (length 5.08) hide
+        (name "CHASSIS_GND1"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "SH14"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line (at 15.24 -15.24 180.0) (length 5.08) hide
+        (name "CHASSIS_GND1"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "SH15"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 10.16 0) (length 5.08)
+        (name "P1_2"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P1_2"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 7.62 0) (length 5.08)
+        (name "P1_3"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P1_3"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 5.08 0) (length 5.08)
+        (name "P1_4"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P1_4"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 2.54 0) (length 5.08)
+        (name "P1_5"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P1_5"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 0.0 0) (length 5.08)
+        (name "P1_6"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P1_6"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -2.54 0) (length 5.08)
+        (name "P1_7"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P1_7"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -5.08 0) (length 5.08)
+        (name "P1_8"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P1_8"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -7.62 0) (length 5.08)
+        (name "P1_9"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P1_9"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -10.16 0) (length 5.08)
+        (name "P1_10"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P1_10"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 15.24 -10.16 180.0) (length 5.08)
+        (name "P1_11"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P1_11"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 15.24 -7.62 180.0) (length 5.08)
+        (name "P1_12"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P1_12"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 15.24 -5.08 180.0) (length 5.08)
+        (name "P1_13"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P1_13"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 15.24 -2.54 180.0) (length 5.08)
+        (name "P1_14"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P1_14"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 15.24 0.0 180.0) (length 5.08)
+        (name "P1_15"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P1_15"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 15.24 2.54 180.0) (length 5.08)
+        (name "P1_16"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P1_16"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 15.24 5.08 180.0) (length 5.08)
+        (name "P1_17"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P1_17"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 15.24 7.62 180.0) (length 5.08)
+        (name "P1_18"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P1_18"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 15.24 10.16 180.0) (length 5.08)
+        (name "P1_19"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P1_19"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 15.24 12.7 180.0) (length 5.08)
+        (name "P1_20"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P1_20"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+    )
+    (symbol "U77-C261M-2081_2_0"
+      (rectangle (start -10.16 -17.78) (end 10.16 15.24)
+        (stroke (width 0.254)) (fill (type background))
+      )
+      (pin passive line (at -15.24 12.7 0) (length 5.08)
+        (name "P2_1"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P2_1"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 10.16 0) (length 5.08)
+        (name "P2_2"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P2_2"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 7.62 0) (length 5.08)
+        (name "P2_3"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P2_3"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 5.08 0) (length 5.08)
+        (name "P2_4"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P2_4"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 2.54 0) (length 5.08)
+        (name "P2_5"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P2_5"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 0.0 0) (length 5.08)
+        (name "P2_6"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P2_6"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -2.54 0) (length 5.08)
+        (name "P2_7"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P2_7"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -5.08 0) (length 5.08)
+        (name "P2_8"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P2_8"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -7.62 0) (length 5.08)
+        (name "P2_9"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P2_9"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -10.16 0) (length 5.08)
+        (name "P2_10"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P2_10"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 15.24 -10.16 180.0) (length 5.08)
+        (name "P2_11"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P2_11"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 15.24 -7.62 180.0) (length 5.08)
+        (name "P2_12"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P2_12"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 15.24 -5.08 180.0) (length 5.08)
+        (name "P2_13"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P2_13"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 15.24 -2.54 180.0) (length 5.08)
+        (name "P2_14"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P2_14"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 15.24 0.0 180.0) (length 5.08)
+        (name "P2_15"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P2_15"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 15.24 2.54 180.0) (length 5.08)
+        (name "P2_16"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P2_16"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 15.24 5.08 180.0) (length 5.08)
+        (name "P2_17"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P2_17"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 15.24 7.62 180.0) (length 5.08)
+        (name "P2_18"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P2_18"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 15.24 10.16 180.0) (length 5.08)
+        (name "P2_19"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P2_19"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 15.24 12.7 180.0) (length 5.08)
+        (name "P2_20"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "P2_20"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line (at 15.24 -15.24 180.0) (length 5.08)
+        (name "CHASSIS_GND2"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "SH16"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line (at 15.24 -15.24 180.0) (length 5.08) hide
+        (name "CHASSIS_GND2"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "SH17"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line (at 15.24 -15.24 180.0) (length 5.08) hide
+        (name "CHASSIS_GND2"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "SH18"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line (at 15.24 -15.24 180.0) (length 5.08) hide
+        (name "CHASSIS_GND2"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "SH19"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line (at 15.24 -15.24 180.0) (length 5.08) hide
+        (name "CHASSIS_GND2"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "SH20"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line (at 15.24 -15.24 180.0) (length 5.08) hide
+        (name "CHASSIS_GND2"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "SH21"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line (at 15.24 -15.24 180.0) (length 5.08) hide
+        (name "CHASSIS_GND2"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "SH22"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line (at 15.24 -15.24 180.0) (length 5.08) hide
+        (name "CHASSIS_GND2"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "SH23"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line (at 15.24 -15.24 180.0) (length 5.08) hide
+        (name "CHASSIS_GND2"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "SH24"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line (at 15.24 -15.24 180.0) (length 5.08) hide
+        (name "CHASSIS_GND2"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "SH25"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+    )
+  )
+)
