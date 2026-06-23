@@ -1,7 +1,7 @@
 {
   "board": {
-    "active_layer": 0,
-    "active_layer_preset": "All Layers",
+    "active_layer": 1,
+    "active_layer_preset": "",
     "auto_track_width": true,
     "hidden_netclasses": [],
     "hidden_nets": [],
@@ -33,7 +33,6 @@
       "footprint_text",
       "footprint_anchors",
       "ratsnest",
-      "grid",
       "footprints_front",
       "footprints_back",
       "footprint_values",
@@ -50,8 +49,8 @@
       "conflict_shadows",
       "shapes"
     ],
-    "visible_layers": "ffffffff_ffffffff_ffffffff_ffffffff",
-    "zone_display_mode": 0
+    "visible_layers": "00000000_00000000_00000000_00000011",
+    "zone_display_mode": 1
   },
   "git": {
     "repo_type": "",
@@ -93,7 +92,7 @@
     ],
     "col_widths": [
       296,
-      147,
+      184,
       91,
       67,
       91,
@@ -109,13 +108,13 @@
     "expanded_rows": [],
     "filter_by_net_name": true,
     "filter_by_netclass": true,
-    "filter_text": "CML",
+    "filter_text": "SFP_INPUT_AND_FANOUT/SFP",
     "group_by_constraint": false,
     "group_by_netclass": false,
     "show_unconnected_nets": false,
     "show_zero_pad_nets": false,
     "sort_ascending": false,
-    "sorting_column": 5
+    "sorting_column": 2
   },
   "open_jobsets": [],
   "project": {

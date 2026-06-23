@@ -1,4 +1,4 @@
-26763797035134645
+26781540280847770
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -61383,12 +61383,82 @@ Ferrite vertical LairdTech 28C0236-0JW-10
 2
 2
 Fiber Fanout
+0530470310
+
+
+0
+3
+3
+Fiber Fanout
 02011602101
 02011602101-2
 Connector
 0
 162
 162
+Fiber Fanout
+AMPHENOL_U77-C261M-2081
+
+
+0
+65
+65
+Fiber Fanout
+AMPHENOL_U77C461M2081
+
+
+0
+106
+106
+Fiber Fanout
+APB3227SURKZGKC
+
+
+0
+4
+4
+Fiber Fanout
+BGA77C127P7X11_900X1500X521
+
+
+0
+77
+77
+Fiber Fanout
+QFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm_ThermalVias_Solid
+QFN, 32 Pin (http://ww1.microchip.com/downloads/en/DeviceDoc/8008S.pdf#page=20), generated with kicad-footprint-generator ipc_noLead_generator.py
+QFN NoLead
+0
+52
+33
+Fiber Fanout
+SLP3-350-200-F
+
+
+0
+0
+0
+Fiber Fanout
+Untitled
+
+
+0
+0
+0
+Fiber Fanout
+Untitled_1
+
+
+0
+0
+0
+Fiber Fanout
+WP937SA3EGW
+
+
+0
+6
+6
 Fiducial
 Fiducial_0.5mm_Mask1.5mm
 Fiducial, circular marking, 0.5mm bare copper, 1.5mm soldermask opening

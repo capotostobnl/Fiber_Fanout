@@ -1,4 +1,6 @@
 (sym_lib_table
   (version 7)
   (lib (name "Fiber_Fanout")(type "KiCad")(uri "${KIPRJMOD}/Fiber_Fanout.kicad_sym")(options "")(descr ""))
+  (lib (name "U77C461M2081")(type "KiCad")(uri "${KIPRJMOD}/U77C461M2081.kicad_sym")(options "")(descr ""))
+  (lib (name "LTM4644IY-1_PBF")(type "KiCad")(uri "${KIPRJMOD}/LTM4644IY-1_PBF.kicad_sym")(options "")(descr ""))
 )
